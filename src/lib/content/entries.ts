@@ -1,6 +1,7 @@
 import entry01 from '../../entries/entry-01-project-plan.md?raw';
 import entry02 from '../../entries/entry-02-project-plan-v2.md?raw';
 import entry03 from '../../entries/entry-03-system-requirements.md?raw';
+import entry04 from '../../entries/entry-04-project-release-1.md?raw';
 
 export interface Entry {
 	id: string;
@@ -50,5 +51,16 @@ export const entries: Entry[] = [
 		body: entry03,
 		url: 'https://docs.google.com/document/d/1BL0pBfiaeCWs1jGxk-Ss_8VxaPAoN6vho3zUtWxLdWk/edit?usp=sharing',
 		urlLabel: 'View System Requirements Document →'
+	},
+	{
+		id: 'entry-04',
+		slug: 'entry-04-project-release-1',
+		file: 'entry-04-project-release-1.md',
+		title: 'Project Release 1',
+		date: '2026-11-11',
+		description: 'This is project release 1 for Sakuna PH.',
+		body: entry04,
+		url: 'https://drive.google.com/drive/folders/1lIVl4MocHbARDQD8nQTeYVqFnxPtkzXB?usp=sharing',
+		urlLabel: 'Watch the video demo →'
 	}
 ];
