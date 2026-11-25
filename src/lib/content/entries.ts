@@ -2,6 +2,7 @@ import entry01 from '../../entries/entry-01-project-plan.md?raw';
 import entry02 from '../../entries/entry-02-project-plan-v2.md?raw';
 import entry03 from '../../entries/entry-03-system-requirements.md?raw';
 import entry04 from '../../entries/entry-04-project-release-1.md?raw';
+import entry05 from '../../entries/entry-05-software-test-report.md?raw';
 
 export interface Entry {
 	id: string;
@@ -62,5 +63,16 @@ export const entries: Entry[] = [
 		body: entry04,
 		url: 'https://drive.google.com/drive/folders/1lIVl4MocHbARDQD8nQTeYVqFnxPtkzXB?usp=sharing',
 		urlLabel: 'Watch the video demo →'
+	},
+	{
+		id: 'entry-05',
+		slug: 'entry-05-software-test-report',
+		file: 'entry-05-software-test-report.md',
+		title: 'Software Test Report',
+		date: '2026-11-25',
+		description: 'Simply a guide/template for the software test report.',
+		body: entry05,
+		url: '../../software-test-report.pdf',
+		urlLabel: 'View Software Test Report →'
 	}
 ];
