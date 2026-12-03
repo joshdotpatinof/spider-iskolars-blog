@@ -2,7 +2,9 @@ import entry01 from '../../entries/entry-01-project-plan.md?raw';
 import entry02 from '../../entries/entry-02-project-plan-v2.md?raw';
 import entry03 from '../../entries/entry-03-system-requirements.md?raw';
 import entry04 from '../../entries/entry-04-project-release-1.md?raw';
-import entry05 from '../../entries/entry-05-software-test-report.md?raw';
+import entry05 from '../../entries/entry-05-software-test-report-template.md?raw';
+import entry06 from '../../entries/entry-06-software-test-report.md?raw';
+import entry07 from '../../entries/entry-07-course-agreement-signed.md?raw';
 
 export interface Entry {
 	id: string;
@@ -66,13 +68,35 @@ export const entries: Entry[] = [
 	},
 	{
 		id: 'entry-05',
-		slug: 'entry-05-software-test-report',
-		file: 'entry-05-software-test-report.md',
-		title: 'Software Test Report',
+		slug: 'entry-05-software-test-report-template',
+		file: 'entry-05-software-test-report-template.md',
+		title: 'Software Test Report Template',
 		date: '2026-11-25',
 		description: 'Simply a guide/template for the software test report.',
 		body: entry05,
-		url: '../../software-test-report.pdf',
+		url: '../../spider-iskolars-software-test-report-template.pdf',
+		urlLabel: 'View Software Test Report Template →'
+	},
+	{
+		id: 'entry-06',
+		slug: 'entry-06-software-test-report',
+		file: 'entry-06-software-test-report.md',
+		title: 'Team-Plastics Software Test Report',
+		date: '2026-11-30',
+		description: 'Software test report for the Team-Plastics project.',
+		body: entry06,
+		url: '../../team-plastics-software-test-report.pdf',
 		urlLabel: 'View Software Test Report →'
+	},
+	{
+		id: 'entry-07',
+		slug: 'entry-07-course-agreement-signed',
+		file: 'entry-07-course-agreement-signed.md',
+		title: 'Signed Course Agreement',
+		date: '2026-11-30',
+		description: 'Signed course agreement for the Spider-Iskolars project.',
+		body: entry07,
+		url: '../../course-agreement-signed.pdf',
+		urlLabel: 'View Signed Course Agreement →'
 	}
 ];
